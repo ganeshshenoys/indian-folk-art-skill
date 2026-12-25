@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: madhubani-menu-border
+expected_outcome: |
+  A 1200xN (N about 120) Madhubani border strip whose repeats divide the width exactly so the left and right edges match.

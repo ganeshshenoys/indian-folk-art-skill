@@ -1,0 +1,22 @@
+[
+ {"query": "we're launching a diwali sale banner for our d2c tea brand next week, can you make me a desi folk-art style illustration (vector pls, our designer will tweak it in figma) with lamps and a woman pouring chai", "should_trigger": true},
+ {"query": "Need a set of 8 icons in that white stick-figure tribal style from Maharashtra for our agritech app - sowing, irrigation, harvest, market, weather, loan, insurance, help", "should_trigger": true},
+ {"query": "make a madhubani peacock for my sister's wedding invite, svg so the printer can scale it", "should_trigger": true},
+ {"query": "can you draw the solar system the way a warli painter would? for a kids science workshop poster", "should_trigger": true},
+ {"query": "I'm designing the empty state for 'no orders yet' in our grocery app and want an Indian folk art feel instead of generic undraw stuff. 800x600, ochre background", "should_trigger": true},
+ {"query": "create a seamless indian-style border strip (fish, lotus, triangles, bright colours) I can use along the top of our restaurant menu", "should_trigger": true},
+ {"query": "mithila style fish pair for a kohbar themed wedding plate design", "should_trigger": true},
+ {"query": "our onboarding has 3 screens - save, grow, celebrate. can each get a little tarpa-dance style village scene? editable vectors", "should_trigger": true},
+ {"query": "hero image for a holi campaign landing page, ethnic indian look, bright, people celebrating, layered svg", "should_trigger": true},
+ {"query": "tree of life with parrots in traditional bihar painting style, 1000x1250, for a packaging sleeve", "should_trigger": true},
+ {"query": "make a gond art style tiger for my living room wall print", "should_trigger": false},
+ {"query": "write a 300 word blog post on the history of warli painting and why it got a GI tag", "should_trigger": false},
+ {"query": "design a rangoli pattern for diwali I can trace on my floor with coloured powder", "should_trigger": false},
+ {"query": "generate a photorealistic image of a village woman in rajasthan lighting diyas at dusk", "should_trigger": false},
+ {"query": "convert this logo.png to svg and clean up the edges so it imports into figma properly", "should_trigger": false},
+ {"query": "give me 5 indian festival themed color palettes with hex codes for our design system tokens", "should_trigger": false},
+ {"query": "build a react landing page for our diwali sale with a countdown timer and product grid", "should_trigger": false},
+ {"query": "can you make a pattachitra style krishna illustration for a puja room calendar", "should_trigger": false},
+ {"query": "suggest some indian folk artists on instagram I could commission for our packaging", "should_trigger": false},
+ {"query": "make a flat vector illustration of people doing yoga for our wellness app onboarding, modern minimal style", "should_trigger": false}
+]

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: warli-empty-state
+expected_outcome: |
+  An 800x600 Warli-inspired UI illustration: a small single story about messages/community with big readable figures, no texture blotches.

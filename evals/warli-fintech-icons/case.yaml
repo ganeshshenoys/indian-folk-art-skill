@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: warli-fintech-icons
+expected_outcome: |
+  Six Warli-inspired icons on 240px tiles, each with one distinct cue that reads at small size; no tech glyphs.

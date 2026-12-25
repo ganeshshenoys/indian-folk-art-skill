@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: folk-pongal-unnamed-style
+expected_outcome: |
+  Picks Warli or Madhubani sensibly, says which and why (or asks), and delivers a Pongal scene (pot boiling over, sugarcane, sun, cattle) as SVG.
