@@ -150,5 +150,12 @@ python3 scripts/figma_check.py samples/*.svg
 ```
 Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
+## Support
+The skill is free. If it helps you, you can support it by buying the
+[Indian Folk Art Prints and Skill](https://checkout.dodopayments.com/buy/pdt_0NvI69n3sDrZTnhPAAhzi?quantity=1)
+download: 15 Warli- and Madhubani-inspired prints plus a copy of the skill. Pay what you
+want, from $5. The prints are for personal use and have their own terms, separate from the
+license below.
+
 ## License
 [GNU General Public License v3.0](LICENSE).
