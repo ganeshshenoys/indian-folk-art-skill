@@ -14,6 +14,16 @@ packaging, in the traditional colours or your own. [See all 18 samples](samples/
 
 ## Install
 
+Run this in your project's folder:
+```bash
+npx skills add ganeshshenoys/indian-folk-art-skill
+```
+It finds the coding agents on your computer, such as Claude Code, Cursor and Codex, and asks
+where to add the skill. Add `-g` to install it for all your projects. The command uses the
+open source [skills](https://github.com/vercel-labs/skills) tool and needs Node.js 22.20 or newer.
+
+### Install with git instead
+
 **Claude Code** (personal, all projects):
 ```bash
 git clone https://github.com/ganeshshenoys/indian-folk-art-skill ~/.claude/skills/indian-folk-art-svg
